@@ -1,0 +1,1 @@
+The Maschine Interface(MI) can be used in conjunction with a [Main Maschine Interface(MMI)](Main-Maschine-Interface) to interface with a Maschine. It's only use is to grant the MMI access to more faces of a Maschine, it can be linked to a MMI with a [Linkcard](Linkcard)

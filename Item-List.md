@@ -1,3 +1,3 @@
 * [Linkcard](Linkcard)
-* Token
-* Recipe Pattern
+* [Token](Token)
+* (Recipe Pattern)

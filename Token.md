@@ -1,0 +1,3 @@
+A Token contains the information for a crafting job.
+A Token can be created automatically by the [Token Generator](Token-Generator) or manually by a Player via the [Player Token Generator](Player-Token-Generator).
+When a Token is detected by an idle [Queue Stack](Queue-Stack) in one of the Inventories connected via one of the [linked](Linkcard) [Permanent Storage Interfaces](Storage-Interfaces) it will check the [linked](Linkcard) [Recipe Banks](Recipe-Bank) for a Recipe that produces the requested Item if one is found the Token will be removed form the Inventory and the crafting job will be started.

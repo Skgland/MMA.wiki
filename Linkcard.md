@@ -1,7 +1,7 @@
 The Linkcard can be [Shift Right clicked] onto any Block to set the Link-Coordinates on the card.
 [Shift Right click] into the air to clear the link.
 
-The Linkcard linkes the following Blocks:
+The Linkcard links the following Blocks:
 * Maschine Interface -> Main Maschine Interface
 * Main Maschine Interface -> Recipe Bank
 * Recipe Bank -> Queue Stack

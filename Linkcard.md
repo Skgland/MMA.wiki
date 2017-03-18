@@ -6,4 +6,4 @@ The Linkcard links the following Blocks:
 * Main Maschine Interface -> Recipe Bank
 * Recipe Bank -> Queue Stack
 * Permanent/Temporary Stoprage Interface -> Queue Stack
-* (Player) Token Generator -> Recipe Bank
+* Recipe Bank -> (Player) Token Generator

@@ -1,0 +1,1 @@
+Stores a crafting Recipe

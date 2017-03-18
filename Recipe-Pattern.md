@@ -1,1 +1,1 @@
-Stores a crafting Recipe
+Stores a crafting Recipe in a [Recipe Bank](Recipe-Bank)

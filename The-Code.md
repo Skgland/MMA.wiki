@@ -1,3 +1,2 @@
-The following article shall guide the one wanting to contribute or use the Mods API.
-
-[TODO](Todo)  
+[Contributer Information](Code-Base-Overview)
+[The API](MBMA-API)

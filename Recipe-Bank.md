@@ -1,1 +1,1 @@
-The Recipe Bank stores Recipes and their associated [Main Maschine Interfaces](Main-Maschine-Interfaces).
+The Recipe Bank stores Recipes and their associated [Main Maschine Interfaces](Main-Maschine-Interface).

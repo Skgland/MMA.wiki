@@ -1,3 +1,4 @@
 A Token contains the information for a crafting job.  
-A Token can be created automatically by the [Token Generator(TG)](Token-Generator) or manually by a Player via the [Player Token Generator(PTG)](Player-Token-Generator), the Token itself has a basic GUI to set the desired Request as well but it does not provide all the possibilities of the PTG or TG.  
+A Token can be created automatically by the [Token Generator(TG)](Token-Generator) or manually by a Player via the [Player Token Generator(PTG)](Player-Token-Generator).
+The Token itself has a basic GUI (might get removed in the future) to set the desired Request as well but it does not provide all the possibilities of the PTG or TG.  
 When a Token is detected by an idle [Queue Stack(QS)](Queue-Stack) in one of the connected Inventories it will check the [linked](Linkcard) [Recipe Banks](Recipe-Bank) for a Recipe that produces the requested Item if one is found the Token will be removed form the Inventory and stored in the QS and the crafting job will be started.

@@ -11,5 +11,5 @@ The QS will craft all requirements if necessary and possible.
 All excess Items will be kept in (T) until the operation is completed.
 Multiple QS might operate independently, deadlock should not happen because machines are only reserved when crafting is possible.
 
-* P indicates that it has to be an inventory linked via a Permanent Storage Interface
-* T indicates that it has to be an inventory linked via a Temporary Storage Interface
+* P indicates that it has to be an inventory linked via a Storage Interface linked via a Permanent Slot
+* T indicates that it has to be an inventory linked via a Storage Interface linked via a Temporary Slot

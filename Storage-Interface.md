@@ -1,5 +1,5 @@
-Note: This article is not up-to-date the two types of interfaces are now merged into the Storage Interface,
-the mode of operation depends on the slot the Linkcard is placed in in the QueueStack.
+**Note: This article is not up-to-date the two types of interfaces are now merged into the Storage Interface,**
+**the mode of operation depends on the slot the Linkcard is placed in in the QueueStack.**
 
 The two types of Storage Interfaces share one Property:  
 They make Storage Blocks as Chests accessible by the QueueStack(QS).  
